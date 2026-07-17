@@ -1,0 +1,6 @@
+{
+  "name": "Notes App",
+  "description": "A clean, modern single-screen notes application featuring categories, instant search, and local storage persistence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
